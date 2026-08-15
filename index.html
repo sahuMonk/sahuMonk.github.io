@@ -13,7 +13,7 @@
 <body>
 <header class="nav">
   <div class="wrap nav-inner">
-    <a class="brand" href="#home">Mayank<span>.</span></a>
+    <a class="brand" href="#home">Mayank Sahu<span>.</span></a>
     <nav>
       <a href="#about">About</a>
       <a href="#skills">Skills</a>
@@ -40,7 +40,7 @@
       </p>
       <div class="actions">
         <a class="button primary" href="#projects">View Projects</a>
-        <a class="button secondary" href="https://www.linkedin.com/in/mayank-sahu-6b89681a1/" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a class="button secondary" href="Mayank-Sahu-Resume.pdf" target="_blank" rel="noopener">Download Resume ↓</a>
       </div>
     </div>
     <div class="terminal-card">
@@ -91,27 +91,35 @@ Analytics</code></pre>
   <div class="wrap">
     <p class="eyebrow">02 / TECH STACK</p>
     <h2>Tools & technologies</h2>
-    <div class="skill-groups">
-      <article class="skill-group">
-        <h3>☁ Azure & Cloud</h3>
-        <div class="tags"><span>Azure</span><span>Azure Data Factory</span><span>ADLS Gen2</span><span>Azure SQL</span><span>Azure Databricks</span></div>
-      </article>
-      <article class="skill-group">
-        <h3>⚡ Data Engineering</h3>
-        <div class="tags"><span>PySpark</span><span>Apache Spark</span><span>Delta Lake</span><span>Unity Catalog</span><span>Auto Loader</span><span>ETL / ELT</span></div>
-      </article>
-      <article class="skill-group">
-        <h3>💻 Programming & Databases</h3>
-        <div class="tags"><span>Python</span><span>SQL</span><span>Oracle</span><span>MySQL</span></div>
-      </article>
-      <article class="skill-group">
-        <h3>🏗 Architecture & Practices</h3>
-        <div class="tags"><span>Medallion Architecture</span><span>Incremental Loading</span><span>Watermarking</span><span>CDC</span><span>Star Schema</span><span>SCD</span><span>Data Quality</span></div>
-      </article>
-      <article class="skill-group">
-        <h3>🔧 Tools</h3>
-        <div class="tags"><span>Git</span><span>GitHub</span><span>VS Code</span></div>
-      </article>
+    <div class="logo-groups">
+      <article class="logo-group"><h3>☁️ Azure & Cloud</h3><div class="logo-grid">
+        <div class="tech"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azure/azure-original.svg" alt="Azure"><span>Azure</span></div>
+        <div class="tech"><img src="https://code.benco.io/icon-collection/azure-docs/data-factory.svg" alt="Azure Data Factory"><span>ADF</span></div>
+        <div class="tech"><img src="https://miro.medium.com/1*xkem5OSBR4oeQbMptKm6sw.png" alt="ADLS Gen2"><span>ADLS Gen2</span></div>
+        <div class="tech"><img src="https://cdn.simpleicons.org/databricks" alt="Databricks"><span>Databricks</span></div>
+        <div class="tech"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" alt="Azure SQL"><span>Azure SQL</span></div>
+      </div></article>
+      <article class="logo-group"><h3>⚡ Big Data & Lakehouse</h3><div class="logo-grid">
+        <div class="tech"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/apachespark/apachespark-original.svg" alt="Apache Spark"><span>Spark</span></div>
+        <div class="tech"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="PySpark"><span>PySpark</span></div>
+        <div class="tech"><img src="https://www.databricks.com/wp-content/uploads/2019/09/delta-lake-logo.png" alt="Delta Lake"><span>Delta Lake</span></div>
+        <div class="tech"><img src="https://cdn.simpleicons.org/databricks" alt="Unity Catalog"><span>Unity Catalog</span></div>
+        <div class="tech badge-tech"><span>Auto Loader</span></div>
+      </div></article>
+      <article class="logo-group"><h3>💻 Programming & Databases</h3><div class="logo-grid">
+        <div class="tech"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python"><span>Python</span></div>
+        <div class="tech"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/oracle/oracle-original.svg" alt="Oracle"><span>Oracle</span></div>
+        <div class="tech"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" alt="MySQL"><span>MySQL</span></div>
+        <div class="tech"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" alt="SQL"><span>SQL</span></div>
+      </div></article>
+      <article class="logo-group"><h3>🔧 Tools</h3><div class="logo-grid">
+        <div class="tech"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="Git"><span>Git</span></div>
+        <div class="tech"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" alt="GitHub"><span>GitHub</span></div>
+        <div class="tech"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" alt="VS Code"><span>VS Code</span></div>
+      </div></article>
+    </div>
+    <div class="practice-row">
+      <span>ETL / ELT</span><span>Incremental Loading</span><span>Watermarking / CDC</span><span>Medallion Architecture</span><span>Star Schema</span><span>SCD</span><span>Data Quality</span>
     </div>
   </div>
 </section>
@@ -177,47 +185,21 @@ Analytics</code></pre>
   </div>
 </section>
 
-<section class="section architecture">
-  <div class="wrap">
-    <p class="eyebrow">05 / ARCHITECTURE</p>
-    <h2>How the pipeline works</h2>
-    <div class="flow">
-      <div><strong>01</strong><span>Sources</span><small>Database · Files · API</small></div>
-      <b>→</b>
-      <div><strong>02</strong><span>ADF</span><small>Ingestion · Orchestration</small></div>
-      <b>→</b>
-      <div><strong>03</strong><span>ADLS Gen2</span><small>Bronze · Raw</small></div>
-      <b>→</b>
-      <div><strong>04</strong><span>Databricks</span><small>PySpark · Silver</small></div>
-      <b>→</b>
-      <div><strong>05</strong><span>Delta Lake</span><small>Gold · Analytics</small></div>
-    </div>
-  </div>
-</section>
+
 
 <section id="certifications" class="section">
   <div class="wrap">
-    <p class="eyebrow">06 / CERTIFICATIONS</p>
+    <p class="eyebrow">05 / CERTIFICATIONS</p>
     <div class="cert-grid">
-      <article>
-        <span>01</span>
-        <h3>Databricks Certified Data Engineer Associate</h3>
-        <p>Databricks</p>
-        <a class="cert-link" href="https://credentials.databricks.com/d8662a4d-564d-41f1-8f12-cd371f051d6a" target="_blank" rel="noopener">Verify Credential ↗</a>
-      </article>
-      <article>
-        <span>02</span>
-        <h3>Microsoft Certified: Azure Fundamentals</h3>
-        <p>AZ-900 · Microsoft</p>
-        <a class="cert-link" href="https://learn.microsoft.com/en-us/users/MayankSahu-7682/credentials/517A4D09A9FFA762" target="_blank" rel="noopener">Verify Credential ↗</a>
-      </article>
+      <article><span>01</span><h3>Databricks Certified Data Engineer Associate</h3><p>Databricks</p></article>
+      <article><span>02</span><h3>Microsoft Certified: Azure Fundamentals</h3><p>AZ-900 · Microsoft</p></article>
     </div>
   </div>
 </section>
 
 <section class="section education">
   <div class="wrap">
-    <p class="eyebrow">07 / EDUCATION</p>
+    <p class="eyebrow">06 / EDUCATION</p>
     <h2>B.Tech — Computer Science & Engineering</h2>
     <p>Samrat Ashok Technological Institute, Vidisha · 2023 · CGPA 8.19</p>
   </div>
@@ -226,14 +208,14 @@ Analytics</code></pre>
 <section id="contact" class="section contact">
   <div class="wrap contact-grid">
     <div>
-      <p class="eyebrow">08 / CONTACT</p>
+      <p class="eyebrow">07 / CONTACT</p>
       <h2>Let's build something with data.</h2>
       <p>I'm currently looking for Data Engineering opportunities and am available to join immediately.</p>
     </div>
     <div class="contact-links">
-      <a href="mailto:mayanksahu212@gmail.com">Email ↗</a>
-      <a href="https://www.linkedin.com/in/mayank-sahu-6b89681a1/" target="_blank" rel="noopener">LinkedIn ↗</a>
-      <a href="https://github.com/sahuMonk" target="_blank" rel="noopener">GitHub ↗</a>
+      <a class="email-contact" href="mailto:mayanksahu212@gmail.com" aria-label="Email Mayank"><img src="https://cdn.simpleicons.org/gmail" alt="Gmail"><span>mayanksahu212@gmail.com</span></a>
+      <a href="https://www.linkedin.com/in/mayank-sahu-6b89681a1/" target="_blank" rel="noopener" aria-label="Mayank on LinkedIn"><img src="https://cdn.simpleicons.org/linkedin" alt="LinkedIn"><span>LinkedIn</span></a>
+      <a href="https://github.com/sahuMonk" target="_blank" rel="noopener" aria-label="Mayank on GitHub"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" alt="GitHub"><span>GitHub</span></a>
     </div>
   </div>
 </section>

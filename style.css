@@ -3,4 +3,22 @@
 @media(max-width:850px){nav{display:none}.hero{padding:90px 0}.hero-grid,.experience,.project-grid,.skill-groups,.cert-grid{grid-template-columns:1fr}.flow{flex-direction:column}.flow b{justify-content:center;transform:rotate(90deg)}.contact-grid{flex-direction:column;align-items:start}}
 @media(max-width:520px){.wrap{width:calc(100% - 28px)}.hero{min-height:auto}.section{padding:80px 0}h1{font-size:50px}footer .wrap{flex-direction:column}}
 
-.cert-link{display:inline-block;margin-top:16px;color:var(--accent);font:11px "DM Mono",monospace;border-bottom:1px solid #355b4b;padding-bottom:3px}.cert-link:hover{border-color:var(--accent)}
+/* Portfolio v3: logo-based skills and contact */
+.logo-groups{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.logo-group{border:1px solid var(--line);background:var(--bg);padding:26px}
+.logo-group h3{font-size:15px;margin-bottom:20px}
+.logo-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+.tech{min-height:92px;border:1px solid var(--line);border-radius:7px;background:var(--surface);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:9px;text-align:center}
+.tech img{width:42px;height:42px;object-fit:contain}
+.tech span{font:9px "DM Mono",monospace;color:var(--muted)}
+.badge-tech span{font-size:9px;color:var(--accent);padding:8px}
+.practice-row{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:18px}
+.practice-row span{border:1px solid var(--line);border-radius:999px;padding:6px 10px;color:var(--muted);font:9px "DM Mono",monospace}
+.contact-links{display:flex;flex-direction:row;gap:10px;min-width:0;align-items:center}
+.contact-links a{display:flex;align-items:center;gap:9px;color:var(--accent);border:1px solid var(--line);background:var(--surface);padding:10px 13px;border-radius:7px;font:11px "DM Mono",monospace}
+.contact-links a:hover{border-color:var(--accent)}
+.contact-links img{width:22px;height:22px;object-fit:contain}
+@media(max-width:850px){.logo-groups{grid-template-columns:1fr}.logo-grid{grid-template-columns:repeat(4,1fr)}.contact-links{flex-wrap:wrap}}
+@media(max-width:520px){.logo-grid{grid-template-columns:repeat(3,1fr)}}
+
+.email-contact span{font-family:"DM Mono",monospace;font-size:10px;word-break:break-all}
